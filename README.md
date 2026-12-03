@@ -164,6 +164,8 @@ python -m reliabilityops history
 
 ## Example CLI Output
 
+The confidence percentages shown below are fixed heuristic scores assigned by the classifier rules, not calibrated probabilities or measured diagnostic accuracy. The example is illustrative; validate suspected causes against service logs and other independent evidence before taking remediation actions.
+
 ```text
 ReliabilityOps Incident Triage
 
